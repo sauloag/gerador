@@ -1,5 +1,5 @@
-2026-12-17 19:34:30,550 - debug - URL Streams https://www.youtube.com/@VorterixOficial/live: {}
-2026-12-17 19:34:31,299 - debug - URL Streams https://www.youtube.com/@americaenvivo/live: {}
-2026-12-17 19:34:32,369 - debug - URL Streams https://www.youtube.com/@LofiGirl/live: {}
-2026-12-17 19:34:32,712 - debug - URL Streams https://www.twitch.tv/xt_t419r: {}
-2026-12-17 19:35:02,989 - error - URL Error https://live-edge01.telecentro.net.ar/live/smil:tlx.smil/playlist.m3u8: HTTPSConnectionPool(host='live-edge01.telecentro.net.ar', port=443): Max retries exceeded with url: /live/smil:tlx.smil/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='live-edge01.telecentro.net.ar', port=443) at 0x75e048dd9f90>, 'Connection to live-edge01.telecentro.net.ar timed out. (connect timeout=15)'))
+2026-12-18 00:16:36,351 - debug - URL Streams https://www.youtube.com/@VorterixOficial/live: {}
+2026-12-18 00:16:37,029 - debug - URL Streams https://www.youtube.com/@americaenvivo/live: {}
+2026-12-18 00:16:37,909 - debug - URL Streams https://www.youtube.com/@LofiGirl/live: {}
+2026-12-18 00:16:38,129 - debug - URL Streams https://www.twitch.tv/xt_t419r: {}
+2026-12-18 00:17:08,484 - error - URL Error https://live-edge01.telecentro.net.ar/live/smil:tlx.smil/playlist.m3u8: HTTPSConnectionPool(host='live-edge01.telecentro.net.ar', port=443): Max retries exceeded with url: /live/smil:tlx.smil/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='live-edge01.telecentro.net.ar', port=443) at 0x7f7e170fdf90>, 'Connection to live-edge01.telecentro.net.ar timed out. (connect timeout=15)'))
